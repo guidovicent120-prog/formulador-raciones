@@ -18,6 +18,12 @@ Autor: Ing. Zoot. Guido Hernán Vicente Montes, Samanguilla, Ayabaca, Piura (Per
 
 Abre `index.html` en cualquier navegador moderno (Chrome, Edge, Firefox). Los datos que ingreses (precios, fórmulas, ingredientes propios) se guardan en el almacenamiento local del navegador de cada equipo; no se suben a ningún servidor.
 
+## Uso sin internet
+
+Abre la página una vez con conexión desde https://guidovicent120-prog.github.io/formulador-raciones/ e instálala desde Chrome o Edge (menú ⋮ → «Transmitir, guardar y compartir» → «Instalar página como aplicación»). A partir de entonces la aplicación se abre y funciona sin internet, porque `sw.js` guarda una copia en el equipo. Cuando haya conexión, descarga sola la versión más reciente.
+
+Al publicar una versión nueva de `index.html`, cambia también el valor de `VERSION` en `sw.js` (por ejemplo, de `formulador-v41` a `formulador-v42`) para que los equipos renueven su copia.
+
 ## Fuentes de los datos
 
 Los requerimientos y la composición de los ingredientes provienen, entre otras, de estas fuentes técnicas, que deben consultarse en su versión original:

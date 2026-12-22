@@ -1,0 +1,15 @@
+{
+  "name": "Formulador de raciones de mínimo costo",
+  "short_name": "Formulador",
+  "description": "Formulación de raciones de mínimo costo para monogástricos, sin conexión a internet.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#EDF0EA",
+  "theme_color": "#2F6B55",
+  "icons": [
+    { "src": "icono-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
